@@ -1,0 +1,98 @@
+.universe{
+
+    position:relative;
+
+    width:700px;
+
+    height:700px;
+
+    margin:80px auto;
+
+}
+
+.center{
+
+    position:absolute;
+
+    width:220px;
+
+    height:220px;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    color:white;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    box-shadow:0 0 40px rgba(37,99,235,.6);
+
+}
+
+.game{
+
+    position:absolute;
+
+    width:120px;
+
+    height:120px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    border:4px solid white;
+
+}
+
+.game:hover{
+
+    transform:scale(1.2);
+
+}
+
+.game0{top:0;left:290px;}
+.game1{top:150px;right:0;}
+.game2{bottom:150px;right:0;}
+.game3{bottom:0;left:290px;}
+.game4{bottom:150px;left:0;}
+.game5{top:150px;left:0;}
+
+.universe:hover .game{
+
+    animation:orbit 12s linear infinite;
+
+}
+
+@keyframes orbit{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
